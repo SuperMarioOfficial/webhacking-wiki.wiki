@@ -1,0 +1,7 @@
+
+### vulscan script
+```
+git clone https://github.com/scipag/vulscan scipag_vulscan
+ln -s `pwd`/scipag_vulscan /usr/share/nmap/scripts/vulscan
+nmap -sV --script=vulscan/vulscan.nse www.example.com
+```
