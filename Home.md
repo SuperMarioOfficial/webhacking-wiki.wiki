@@ -10,4 +10,6 @@ Welcome to the webhack-wiki wiki!
 |The bible|https://owasp.org/www-project-web-security-testing-guide/stable/4-Web_Application_Security_Testing/|
 |portswigger labs|https://portswigger.net/web-security/all-labs|
 
+### writeups
+- https://medium.com/bugbountywriteup/tagged/bug-bounty
 
