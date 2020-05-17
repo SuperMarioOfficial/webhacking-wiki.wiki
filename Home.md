@@ -8,5 +8,6 @@ Welcome to the webhack-wiki wiki!
 |Hackerone video course|https://www.hacker101.com/videos|
 |Bugcrowd presentations|https://github.com/SuperMarioOfficial/bugcrowd_university|
 |The bible|https://owasp.org/www-project-web-security-testing-guide/stable/4-Web_Application_Security_Testing/|
+|portswigger labs|https://portswigger.net/web-security/all-labs|
 
 
