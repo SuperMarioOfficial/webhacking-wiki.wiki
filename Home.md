@@ -13,3 +13,8 @@ Welcome to the webhack-wiki wiki!
 ### writeups
 - https://medium.com/bugbountywriteup/tagged/bug-bounty
 
+### Other resources 
+
+- https://www.exploit-db.com/google-hacking-database
+- https://resources.bishopfox.com/resources/tools/google-hacking-diggity/attack-tools/
+
